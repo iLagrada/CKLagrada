@@ -14,7 +14,7 @@ import weatherpedia from "./projects/WeatherPedia.png";
 import termpw from "./projects/termpw.png";
 import payloadmaster from "./projects/payloadmaster.png";
 import mhft from "./projects/mhft.png";
-import sketcher from "./projects/sketcher.png";
+import sketcher from "./projects/sketcher.jpg";
 import CompileVortex from "./projects/CompileVortex.png";
 
 // Import tech logos
@@ -28,7 +28,7 @@ import tailwind from "./tech/tailwind.png";
 import threejs from "./tech/threejs.png";
 
 // Import common assets
-import logo from "./logo.svg";
+import logo from "./logo.png";
 import github from "./github.png";
 import menu from "./menu.svg";
 import close from "./close.svg";

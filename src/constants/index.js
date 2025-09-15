@@ -57,34 +57,34 @@ export const technologies = [
 
 export const experiences = [
   {
-    title: "AI/ML Intern",
-    company_name: "EduSkill Foundation | AWS Academy | AICTE",
+    title: "Information Technology Specialist II",
+    company_name: "City Information Technology Center",
     icon: eduskill,
     iconBg: "#161329",
-    date: "Sep 2023 - Nov 2023",
+    date: "Jul 2025 - Present",
     points: [
-      "Acquired hands-on knowledge of AWS Cloud Foundation, delving into cloud infrastructure, services, and deployment.",
+      "Acquired hands-on knowledge of Azure Cloud, delving into cloud infrastructure, services, and deployment.",
       "also gaining a solid foundation in Machine Learning, covering topics like algorithms, data analysis, and model building.",
     ],
   },
   {
-    title: "Mathwork Ai Virtual Intern",
-    company_name: "Mathwork | AICTE",
+    title: "Information Technology Specialist II",
+    company_name: "City Information Technology Center",
     icon: mathwork,
     iconBg: "#161329",
-    date: "May 2023 - Sep 2023",
+    date: "Jan 2025 - Jun 2025",
     points: [
-      "Completed virtual internship, gaining a strong foundation in MATLAB, including data analysis and processing.",
+      "Completed Azure Cloud, gaining a strong foundation in City Government of Davao, including data analysis and processing.",
       "Acquired practical skills in image and signal processing, including segmentation, batch processing, and spectral analysis.",
       "Developed expertise in machine learning models for clustering, classification, and regression, and customized deep learning techniques for image classification.",
     ],
   },
   {
-    title: "Artificial Intelligence Intern",
-    company_name: "Edunet Foundation | IBM SkillsBuild | AICTE",
+    title: "Information Technology Specialist II",
+    company_name: "City Information Technology Center",
     icon: edunet,
     iconBg: "#161329",
-    date: "June 2023 - July 2023",
+    date: "Jul 2024 - Dec 2024",
     points: [
       "Engineered a comprehensive Mental Health Fitness Tracker ML model utilizing Python and scikit-learn.",
       "Maximized the model's performance by refining model parameters and employing ensemble methods, yielding an outstanding accuracy percentage of 98.50%.",
@@ -105,7 +105,7 @@ export const projects = [
       { name: "Weather API by API Ninjas", color: "yellow-text-gradient" },
     ],
     image: weatherpedia,
-    source_code_link: "https://github.com/lohitkolluri/WeatherPedia",
+    source_code_link: "",
   },
   {
     name: "Terminal Like Portfolio Website",
@@ -117,7 +117,7 @@ export const projects = [
       { name: "Javascript", color: "pink-text-gradient" },
     ],
     image: termpw,
-    source_code_link: "https://github.com/lohitkolluri/lohitkolluri.github.io",
+    source_code_link: "",
   },
   {
     name: "Mental Health Fitness Tracker",
@@ -130,7 +130,7 @@ export const projects = [
     ],
     image: mhft,
     source_code_link:
-      "https://github.com/lohitkolluri/mental_health_fitness_tracker",
+      "",
   },
   {
     name: "PayloadMaster",
@@ -140,7 +140,7 @@ export const projects = [
       { name: "shell", color: "blue-text-gradient" },
     ],
     image: payloadmaster,
-    source_code_link: "https://github.com/lohitkolluri/PayloadMaster",
+    source_code_link: "",
   },
   {
     name: "CompileVortex",
@@ -152,7 +152,7 @@ export const projects = [
       { name: "HTML", color: "pink-text-gradient" },
     ],
     image: CompileVortex,
-    source_code_link: "https://github.com/lohitkolluri/CompileVortex",
+    source_code_link: "",
   },
   {
     name: "Sketcher",
@@ -165,6 +165,6 @@ export const projects = [
     ],
 
     image: sketcher,
-    source_code_link: "https://github.com/lohitkolluri/Image_to_Pencil_Sketch_App",
+    source_code_link: "",
   },
 ];
